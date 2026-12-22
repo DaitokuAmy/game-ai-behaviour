@@ -13,8 +13,9 @@ MonoBehaviour:
   m_Name: LogNode
   m_EditorClassIdentifier: 
   guid: d9600b0eaae56554d87ec1fcb9565b17
-  position: {x: 96, y: 113}
+  position: {x: 109, y: 110}
   title: 
+  subRoutine: {fileID: 0}
   logType: 3
   text: AAA
 --- !u!114 &11400000

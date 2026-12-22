@@ -43,8 +43,13 @@ namespace GameAiBehaviour.Editor {
         /// アセットを開いた際の処理
         /// </summary>
         [OnOpenAsset]
+#if UNITY_6000_6_OR_NEWER
+        private static bool OnOpen(EntityId entityId, int line) {
+            var target = EditorUtility.EntityIdToObject(entityId);
+#else
         private static bool OnOpen(int instanceId, int line) {
             var target = EditorUtility.InstanceIDToObject(instanceId);
+#endif
             if (target is BehaviourTree data) {
                 Open(data);
                 return true;

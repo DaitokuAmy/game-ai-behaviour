@@ -8,10 +8,8 @@ namespace GameAiBehaviour.Editor {
     /// <summary>
     /// Blackboard表示用のビュー
     /// </summary>
-    public class BlackboardView : VisualElement {
-        public new class UxmlFactory : UxmlFactory<BlackboardView, UxmlTraits> {
-        }
-
+    [UxmlElement]
+    public partial class BlackboardView : VisualElement {
         // GUIContainer
         private IMGUIContainer _container;
         // スクロール位置

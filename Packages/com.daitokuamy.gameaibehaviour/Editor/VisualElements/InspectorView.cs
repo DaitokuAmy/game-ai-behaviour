@@ -7,10 +7,8 @@ namespace GameAiBehaviour.Editor {
     /// <summary>
     /// インスペクタ表示用のビュー
     /// </summary>
-    public class InspectorView : VisualElement {
-        public new class UxmlFactory : UxmlFactory<InspectorView, UxmlTraits> {
-        }
-
+    [UxmlElement]
+    public partial class InspectorView : VisualElement {
         // Inspector描画用エディタ
         private UnityEditor.Editor _editor;
         // スクロール位置

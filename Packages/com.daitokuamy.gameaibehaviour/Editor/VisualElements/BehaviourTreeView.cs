@@ -12,7 +12,8 @@ namespace GameAiBehaviour.Editor {
     /// <summary>
     /// BehaviourTree表示用のGraphView
     /// </summary>
-    public class BehaviourTreeView : GraphView {
+    [UxmlElement]
+    public partial class BehaviourTreeView : GraphView {
         /// <summary>
         /// 整列用のタイプ
         /// </summary>
@@ -23,9 +24,6 @@ namespace GameAiBehaviour.Editor {
             CenterV,
             Left,
             Right,
-        }
-
-        public new class UxmlFactory : UxmlFactory<BehaviourTreeView, UxmlTraits> {
         }
 
         /// <summary>
